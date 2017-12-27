@@ -1,24 +1,24 @@
 ### Welcome to M-Script Wiki!
-Here is M-Script Wiki.
-M-Script is in progressing.
+Here is M-Script Wiki.\
+M-Script is in progressing.\
 I'll release some version soon so please waiting for making!
 
 ### What is the M-Script?
-The M-Script is LLVM Based and Object-Oriented programming language.
-Even though M-Script offers various paradigm (such as Functional and Aspect-Oriented programming).
+The M-Script is LLVM Based and Object-Oriented programming language.\
+Even though M-Script offers various paradigm (such as Functional and Aspect-Oriented programming).\
 Because the M-Script can extend syntax, it can write in every paradigm theoretically.
 
-In default syntax, we can write code like Python.
-If you want to write mathematical code without many functions,
+In default syntax, we can write code like Python.\
+If you want to write mathematical code without many functions,\
 we can write symbol or clipped words instead.
 
 ### So where can I download it?
-I'm sorry... I've not published any versions yet.
-The project is shaped from one student's dream.
-Maybe, it will be not so soon.
-I'll make 
+I'm sorry... I've not published any versions yet.\
+The project is shaped from one student's dream.\
+Maybe, it will be not so soon\
+but I'm making a alpha version as soon as possible. 
 
 ### Issues
-If you find some issues in my English sentences,
-I'll appreciate it.
+If you find some issues in my English sentences,\
+I'll appreciate it.\
 E-mail address: m-script-translation@yahoo.com
