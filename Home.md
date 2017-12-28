@@ -22,4 +22,4 @@ but I'm making a alpha version as soon as possible.
 If you find some issues in my English sentences,\
 please send an e-mail for me.\
 I'll appreciate it.\
-E-mail address: m-script-translation@yahoo.com
+E-mail address: m_script-translation@yahoo.com
