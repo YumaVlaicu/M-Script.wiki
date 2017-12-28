@@ -16,7 +16,9 @@ we can write symbol or clipped words instead.
 I'm sorry... I've not published any versions yet.\
 The project is shaped from one student's dream.\
 Maybe, it will be not so soon\
-but I'm making a alpha version as soon as possible. 
+but I'm making an alpha version as soon as possible
+so please waiting for it\
+and try it when I published.
 
 ### Translation Issues
 If you find some issues in my English sentences,\
