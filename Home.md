@@ -18,7 +18,8 @@ The project is shaped from one student's dream.\
 Maybe, it will be not so soon\
 but I'm making a alpha version as soon as possible. 
 
-### Issues
+### Translation Issues
 If you find some issues in my English sentences,\
+please send an e-mail for me.\
 I'll appreciate it.\
 E-mail address: m-script-translation@yahoo.com
